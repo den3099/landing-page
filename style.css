@@ -1,0 +1,22 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+}
+
+ul {
+    flex-direction: row;
+    list-style: none;
+    gap: 16px;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
