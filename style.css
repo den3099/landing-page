@@ -50,7 +50,9 @@ a {
     display: flex;
     flex-direction: row;
     justify-content: space-around;
-    padding: 16px 32px;
+    align-items: center;
+    padding: 32px;
+    padding-bottom: 64px;
 }
 
 .page-description {
