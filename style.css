@@ -1,9 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
-* {
+body {
     font-family: Roboto, Arial, Helvetica, sans-serif;
     display: flex;
     flex-direction: column;
+    margin: 0px;
 }
 
 header {
@@ -41,6 +42,7 @@ a {
 
 .content {
     display: flex;
+    flex-direction: column;
 }
 
 .section-1 {
@@ -53,6 +55,7 @@ a {
 
 .page-description {
     display: flex;
+    flex-direction: column;
 }
 
 h1 {
