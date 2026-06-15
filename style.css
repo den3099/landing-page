@@ -1,22 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Roboto, Arial, Helvetica, sans-serif;
     display: flex;
     flex-direction: column;
 }
 
 header {
+    background-color: #1F2937;
+    display: flex;
     justify-content: space-between;
     align-items: center;
     flex-direction: row;
 }
 
-ul {
-    flex-direction: row;
-    list-style: none;
-    gap: 16px;
-}
-
 a {
     text-decoration: none;
-    color: #000;
+    color: #e5e7eb;
+}
+
+.Header-Logo {
+    color: #f9faf8;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.header-links {
+    font-size: 18px;
+    display: flex;
+}
+
+.header-list {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 16px;
 }
