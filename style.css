@@ -69,7 +69,8 @@ h1 {
 
 .page-description p,
 .box-text h3, 
-.box-text p {
+.box-text p,
+footer {
     color: #e5e7eb;
     font-size: 18px;
 }
@@ -169,4 +170,9 @@ h1 {
 
 .box .sign-up-btn{
     border-color: #e5e7eb;
+}
+
+footer {
+    text-align: center;
+    background-color: #1F2937;
 }
