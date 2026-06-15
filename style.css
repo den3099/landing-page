@@ -114,6 +114,13 @@ h1 {
     align-items: center;
 }
 
+.figures figure {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
 .figures figure img {
     display: flex;
     width: 200px;
@@ -123,8 +130,4 @@ h1 {
     border-style: solid;
     border-color: #3882f6;
     border-radius: 8px;
-}
-
-.figures figure figcaption {
-    text-align: center;
 }
