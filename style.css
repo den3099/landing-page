@@ -66,3 +66,13 @@ h1 {
     font-size: 18px;
 }
 
+.sign-up-btn {
+    background-color: #3882f6;
+    color: #f9faf8;
+    font-size: 18px;
+    width: 100px;
+    text-align: center;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #3882f6;
+}
