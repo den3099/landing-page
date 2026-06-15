@@ -67,7 +67,9 @@ h1 {
     font-weight: 900;
 }
 
-.page-description p {
+.page-description p,
+.box-text h3, 
+.box-text p {
     color: #e5e7eb;
     font-size: 18px;
 }
@@ -143,4 +145,28 @@ h1 {
     justify-content: center;
     align-items: center;
     padding: 32px 100px;
+}
+
+.section-4 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.section-4 .box {
+    display: flex;
+    background-color: #3882f6;
+    justify-content: center;
+    align-items: center;
+}
+
+.box-text {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+}
+
+.box .sign-up-btn{
+    border-color: #e5e7eb;
 }
