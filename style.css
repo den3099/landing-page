@@ -58,6 +58,7 @@ a {
 .page-description {
     display: flex;
     flex-direction: column;
+    width: 400px;
 }
 
 h1 {
@@ -124,6 +125,7 @@ footer {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    width: 200px;
 }
 
 .figures figure img {
